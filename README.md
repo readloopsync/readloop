@@ -1,4 +1,9 @@
-# Readloop
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readloop-logo-white.svg">
+    <img alt="Readloop" src="assets/readloop-logo.svg" width="420">
+  </picture>
+</h1>
 
 **Put your [Readwise Reader](https://readwise.io/read) library on an e-ink reader — and get read‑state back.**
 
